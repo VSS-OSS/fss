@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassLibrary1", "ClassLibrary1.csproj", "{4260CE1D-D63C-455C-ACE9-F3224EA0B4E0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inventec.Fss.Client", "..\Inventec.Fss.Client\Inventec.Fss.Client.csproj", "{3A3152CF-5FEB-40B9-AFE8-D1D0791489C1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4260CE1D-D63C-455C-ACE9-F3224EA0B4E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4260CE1D-D63C-455C-ACE9-F3224EA0B4E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4260CE1D-D63C-455C-ACE9-F3224EA0B4E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4260CE1D-D63C-455C-ACE9-F3224EA0B4E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A3152CF-5FEB-40B9-AFE8-D1D0791489C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A3152CF-5FEB-40B9-AFE8-D1D0791489C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A3152CF-5FEB-40B9-AFE8-D1D0791489C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A3152CF-5FEB-40B9-AFE8-D1D0791489C1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AEE801D8-313F-42C5-8B15-0464EACA5D9A}
+	EndGlobalSection
+EndGlobal
